@@ -1,7 +1,8 @@
 ## How to use git
 
 ### To check what branch you're on and show all file changes
-    `git status`
+
+`git status`
 
 ### To tackle a new feature
 
