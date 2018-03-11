@@ -28,7 +28,27 @@ Useful response JSON data:
                     subreddit: {{ subreddit_name }},
                     title: {{ title }},
                     previews: {
-                        /* useless data, cannot be accessed */
+                        images: [
+                            ...
+                            {
+                                source: {
+                                    url: {{ url }},
+                                    width: {{ imageWidth }},
+                                    height: {{ imageHeight }}
+                                },
+                                resolutions: [
+                                    /* for lower resolutions */
+                                    ...
+                                    {
+                                        url: {{ url }},
+                                        width: {{ imageWidth }},
+                                        height: {{ imageHeight }}
+                                    },
+                                    ...
+                                ]
+                            },
+                            ...
+                        ]
                     },
                     post_hint: {{ type of post: image }},
                     whitelist_status: {{ post stats: nsfw, etc }},
