@@ -6,8 +6,9 @@
 
 ### To tackle a new feature
 
-1. make sure all branches are updated:
+1. make sure you are in master branch, update local by pulling from remote:
 
+    `git checkout master`
     `git pull`
 
 2. create a branch either in GitHub, or on command line, branch name: your_name/what_you_are_working_on
@@ -33,18 +34,21 @@
 1. Follow the step 1 & 2 above, everything should be fine.
 
 ### When merge-conflict, or branch is behind on commits
-1. update all branches
+1. Commit all changes in your current branch.
 
+2. make sure you are in master branch, update local by pulling from remote:
+
+    `git checkout master`
     `git pull`
 
-2. rebase to merge master into your branch, and resolve conflict (make sure you are at your branch, not master)
+3. rebase to merge master into your branch, and resolve conflict (make sure you are at your branch, not master)
 
     `git rebase -i master` (or you can use `git merge`, whichever you prefer)
 
 Following is instructions for rebase:
 
-3. The program should jump into a vim editor showing all commits ready to be rebased, type :q to quit the editor and the rebase should begin.
+4. The program should jump into a vim editor showing all commits ready to be rebased, type :q to quit the editor and the rebase should begin.
 
-4. If any conflicts pops up, type `git status` to show which files have conflicts, resolve them, and type `git rebase --continue to continue the rebase process.
+5. If any conflicts pops up, type `git status` to show which files have conflicts, resolve them, and type `git rebase --continue` to continue the rebase process. If you'd like to aboard the process, type `git rebase --abort`.
 
-5. After done rebasing, type `git push origin yourBranchName --force" to force update the remote branch.
+6. After done rebasing, type `git push origin yourBranchName --force" to force update the remote branch.
