@@ -39,7 +39,7 @@
 
 2. rebase to merge master into your branch, and resolve conflict (make sure you are at your branch, not master)
 
-    `git rebase -i master` (or you can `git merge`, whichever you prefer)
+    `git rebase -i master` (or you can use `git merge`, whichever you prefer)
 
 Following is instructions for rebase:
 
