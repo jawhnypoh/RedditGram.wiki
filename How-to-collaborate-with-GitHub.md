@@ -20,7 +20,7 @@
 
 4. To make a PR (pull request)
     
-    Go to the GitHub page, refresh the page, and click "Compare & Pull Request" and finish the PR template to create the pull request.
+    Go to the GitHub page, refresh the page, and click "Compare & Pull Request" and finish the PR template to create the pull request. Make sure to put "ready to review" label if it is ready to be reviewed.
 
 ### When forgot to make a new branch
 
