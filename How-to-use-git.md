@@ -1,4 +1,4 @@
-## How to collaborate
+## How to use git
 ### To tackle a new feature
 1. make sure all branches are updated:
 
