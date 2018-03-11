@@ -4,6 +4,10 @@
 
 `git status`
 
+### To see all branch names
+
+`git branch`
+
 ### To tackle a new feature
 
 1. make sure you are in master branch, update local by pulling from remote:
