@@ -17,8 +17,8 @@ Useful response JSON data:
 {
     kind: "listing",
     data: {
-        before: {{ t3_code }},
-        after: {{ t3_code }},
+        before: {{ t3_id or null }},
+        after: {{ t3_id }},
         whitelist_status: {{ data status: nsfw, etc }},
         children: [
             ...
@@ -32,7 +32,7 @@ Useful response JSON data:
                     },
                     post_hint: {{ type of post: image }},
                     whitelist_status: {{ post stats: nsfw, etc }},
-                    name: {{ t3_code }},
+                    name: {{ t3_id }},
                     url: {{ url of image }},
                     created: {{ date_created }},
                 }
@@ -66,22 +66,22 @@ Useful response JSON data:
 {
     kind: "listing",
     data: {
-        before: {{ t3_code }},
-        after: {{ t3_code }},
+        before: {{ t5_id or null }},
+        after: {{ t5_id }},
         whitelist_status: {{ data status: nsfw, etc }},
         children: [
             ...
             {
                 kind: "t3",
                 data: {
-                    subreddit: {{ subreddit_name }},
+                    display_name_prefixed: {{ display name with "r/" prefix }}
                     title: {{ title }},
                     previews: {
                         /* useless data, cannot be accessed */
                     },
                     post_hint: {{ type of post: image }},
-                    whitelist_status: {{ post stats: nsfw, etc }},
-                    name: {{ t3_code }},
+                    whitelist_status: {{ post stats: promo_adult_nsfw, etc }},
+                    name: {{ t5_id }},
                     url: {{ url of image }},
                     created: {{ date_created }},
                 }
