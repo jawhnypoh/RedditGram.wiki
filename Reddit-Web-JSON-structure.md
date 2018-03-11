@@ -94,12 +94,10 @@ Useful response JSON data:
             {
                 kind: "t3",
                 data: {
-                    display_name_prefixed: {{ display name with "r/" prefix }}
+                    display_name_prefixed: {{ display name with "r/" prefix }},
+                    display_name: {{ display name, usually same as title }},
                     title: {{ title }},
-                    previews: {
-                        /* useless data, cannot be accessed */
-                    },
-                    post_hint: {{ type of post: image }},
+                    audience_target: {{ targeted audience: gaming, photography, etc }},
                     whitelist_status: {{ post stats: promo_adult_nsfw, etc }},
                     name: {{ t5_id }},
                     url: {{ url of image }},
