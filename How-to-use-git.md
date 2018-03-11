@@ -51,4 +51,4 @@ Following is instructions for rebase:
 
 5. If any conflicts pops up, type `git status` to show which files have conflicts, resolve them, and type `git rebase --continue` to continue the rebase process. If you'd like to aboard the process, type `git rebase --abort`.
 
-6. After done rebasing, type `git push origin yourBranchName --force" to force update the remote branch.
+6. After done rebasing, type `git push origin yourBranchName --force` to force update the remote branch.
