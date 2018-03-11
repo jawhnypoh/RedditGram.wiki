@@ -42,4 +42,14 @@ Useful response JSON data:
 }
 ```
 
+### For searching subreddit names
+
+url & query:
+
+    `www.reddit.com/r/[subreddit]/.json?={count=#}&{before/after=t3_code}&{limit=#}`
+
+parameters:
+
+- 
+
 There might be more useful data, but go search it yourself if needed.
