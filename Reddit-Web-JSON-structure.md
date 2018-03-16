@@ -28,7 +28,7 @@ Useful response JSON data:
                     subreddit: {{ subreddit_name }},
                     title: {{ title }},
                     author: {{ author }},
-                    previews: {
+                    preview: {
                         images: [
                             ...
                             {
