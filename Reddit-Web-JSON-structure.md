@@ -68,14 +68,14 @@ Useful response JSON data:
 
 url & query:
 
-    `www.reddit.com/subreddits/search.json?={q=searchQuery}{count=#}&{before/after=t3_code}&{limit=#}&
+    `www.reddit.com/subreddits/search.json?={q=searchQuery}{count=#}&{before/after=t5_code}&{limit=#}&
         {sort=sortMethod}&{include_over_18=Boolean}&{raw_json=1}`
 
 parameters:
 
 - q: search query, string type
 - count: post count number (useless)
-- before/after: code to represent post to start from or end at. t3_code is within json. (default: latest posts)
+- before/after: code to represent post to start from or end at. t5_code is within json. (default: latest posts)
 - limit: the number of post to be fetched. (default: 25, max: 100)
 - raw_json (always = 1, so some characters are not in html alt-codes)
 - sort: sortMethod (relevancy, activity) (optional)
