@@ -69,7 +69,7 @@ Useful response JSON data:
 url & query:
 
     `www.reddit.com/subreddits/search.json?={q=searchQuery}{count=#}&{before/after=t5_code}&{limit=#}&
-        {sort=sortMethod}&{include_over_18=Boolean}&{raw_json=1}`
+        {sort=sortMethod}&{raw_json=1}`
 
 parameters:
 
@@ -79,7 +79,6 @@ parameters:
 - limit: the number of post to be fetched. (default: 25, max: 100)
 - raw_json (always = 1, so some characters are not in html alt-codes)
 - sort: sortMethod (relevancy, activity) (optional)
-- include_over_18: Boolean (1 or 0) (optional)
 
 Useful response JSON data:
 
